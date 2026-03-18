@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+
+# Environment and Credentials (CRITICAL)
+.env
+credentials.json
+
+# Local Output
+output.xlsx
+output.csv
+downloads/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+#Files to ignore
+extracted/
+cache/
+.agents/
